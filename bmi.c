@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
 float weight,height,bmi;
 printf("enter the value for height");
@@ -8,4 +8,5 @@ printf("enter the value for weight");
 scanf("%f",&weight);
 bmi=weight/(height*height);
 printf("the value of bmi is %f\n",bmi);
+  return 0;
 }
