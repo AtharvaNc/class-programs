@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
   int a[50],i,n,j,temp;
 printf("enter the number of elements\n");
@@ -21,5 +21,6 @@ a[j+1]=temp;
 printf("Sorted: ");
     for (i = 0; i < n; i++)
       printf("%d ", a[i]);
+  return 0;
 }
 
