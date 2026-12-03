@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
   int a[20][20],b[20][20],c[20][20],m,n,i,j;
 printf("enter the number of rows and column");
@@ -20,4 +20,5 @@ for(i=0;i<m;i++){
     }
   printf("\n");
 }
+  return 0;
 }
