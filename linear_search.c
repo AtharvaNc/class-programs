@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
   int a[100],i,n,key,flag=0;
 printf("enter the number of element\n");
@@ -21,5 +21,6 @@ if(flag=1)
 printf("element found at %d\n",i+1);
 else
 printf("element not found\n");
+  return 0;
 
 }
