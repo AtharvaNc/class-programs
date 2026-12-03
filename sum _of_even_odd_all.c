@@ -1,5 +1,5 @@
 #include<stdio.h>
-void main()
+int main()
 {
 int a[50],i,n,sum=0,esum=0,osum=0;
 printf("enter the number of elements\n");
@@ -18,4 +18,5 @@ else
 printf("the sum of all elements is %d",sum);
 printf("the sum of all even number is %d",esum);
 printf("the sum of all odd numbers is %d",osum);
+  return 0;
 }
