@@ -1,7 +1,8 @@
 #include<stdio.h>
 int main()
 {
-int a[50],i,n,sum=0,esum=0,osum=0;
+int a[50],i,n;
+int sum=0,esum=0, osum=0;  
 printf("enter the number of elements\n");
 scanf("%d",&n);
 printf("enter the array elements\n");
