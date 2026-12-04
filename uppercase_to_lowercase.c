@@ -1,10 +1,14 @@
 #include<stdio.h>
-int main()
+int main(void)
 {
   char upper,lower;
 printf("enter the value for upper");
 scanf(" %c",&upper);
-lower=upper+32;
-printf("the character in lower case is %c",lower);
+  if(upper>='A' && upper<='Z'){
+    lower=upper+32;
+    printf("the character  in lower case is %c\n",lower);
+  }else{
+    printf("invalid input! please enter an uppercase letter from A to Z.\n");
+  }
   return 0;
 }
