@@ -2,7 +2,7 @@
 
 struct Student { int roll; char name[50]; float marks; };
 
-int main() { struct Student s[100]; int choice, count = 0, i;
+int main() { struct Student s[100];int choice, count = 0, i;
 
 while (1) {
     printf("\n===== STUDENT MANAGEMENT SYSTEM =====\n");
