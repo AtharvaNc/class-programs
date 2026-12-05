@@ -3,10 +3,10 @@
 #include <string.h>
 
 int main() {
-    char s1[50], s2[50];
+    char s1[50],s2[50];
     int i, j = 0;
 
-    printf("Enter a string: ");
+    printf("Enter a string\n: ");
     scanf("%s", s1);
 
     for (i = strlen(s1) - 1; i >= 0; i--)
