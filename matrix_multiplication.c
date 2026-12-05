@@ -6,6 +6,12 @@ int main() {
     scanf("%d%d", &r1, &c1);
     printf("Rows and columns of second matrix: ");
     scanf("%d%d", &r2, &c2);
+    if(r1<1 || r1>10 || c1<1 || c1>10 ||
+   r2<1 || r2>10 || c2<1 || c2>10)
+{
+    printf("Invalid matrix dimensions\n");
+    return 0;
+}
     if (c1 != r2) {
         printf("Multiplication not possible\n");
         return 0;
