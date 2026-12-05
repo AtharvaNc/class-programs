@@ -17,7 +17,7 @@ flag=1;
 break;
 }
 }
-if(flag=1)
+if(flag==1)
 printf("element found at %d\n",i+1);
 else
 printf("element not found\n");
