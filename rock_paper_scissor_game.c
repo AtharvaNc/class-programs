@@ -9,14 +9,12 @@ printf("===== ROCK PAPER SCISSORS =====\n");
 printf("\n1. Rock");
 printf("\n2. Paper");
 printf("\n3. Scissors");
-
 printf("\n\nEnter your choice (1-3): ");
 
 if (scanf("%d", &user) != 1 || user < 1 || user > 3) {
     printf("Invalid choice!\n");
     return 1;
 }
-
 computer = rand() % 3 + 1;
 
 printf("\nYou chose: %d", user);
@@ -35,6 +33,4 @@ else {
 }
 
 return 0;
-
-
 }
