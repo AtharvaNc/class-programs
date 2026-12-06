@@ -25,5 +25,4 @@ int main()
     printf("the smallest element is %d found at position %d",small,small_index);
     printf("the largest position is %d found at position %d",large,large_index);   
     return 0;
-
 }
