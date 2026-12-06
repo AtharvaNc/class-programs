@@ -22,5 +22,4 @@ printf("element found at %d\n",i+1);
 else
 printf("element not found\n");
   return 0;
-
 }
