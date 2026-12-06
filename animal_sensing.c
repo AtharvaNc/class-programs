@@ -6,32 +6,27 @@
 
 #define ALERT_DISTANCE_CM 120.0
 #define SAMPLE_COUNT 25
-
 typedef struct {
     double distance_cm;
     bool motion_detected;
     int confidence_pct;
 } SensorReading;
-
 static void sleep_ms(int milliseconds) {
     struct timespec ts;
     ts.tv_sec = milliseconds / 1000;
     ts.tv_nsec = (long)(milliseconds % 1000) * 1000000L;
     nanosleep(&ts, NULL);
 }
-
 /* Simulates a PIR + Ultrasonic sensor reading */
 static SensorReading read_sensors(unsigned int *seed) {
     SensorReading r;
     int roll = rand_r(seed) % 100;
 
     if (roll < 35) {
-        /* Simulated animal presence nearby */
         r.motion_detected = true;
         r.distance_cm = 25.0 + (double)(rand_r(seed) % 140); /* 25 to 164 cm */
         r.confidence_pct = 65 + (rand_r(seed) % 35);        /* 65% to 99% */
     } else {
-        /* Quiet / clear area */
         r.motion_detected = false;
         r.distance_cm = 180.0 + (double)(rand_r(seed) % 220); /* 180 to 399 cm */
         r.confidence_pct = rand_r(seed) % 20;
