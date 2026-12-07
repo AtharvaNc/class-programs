@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main() {
+void main() {
  int a[100], n, i, key, low, high, mid, flag = 0;
  printf("Enter n: ");
 scanf("%d", &n);
@@ -17,5 +17,4 @@ low = 0;
   }
   if (flag == 1) printf("Found at position %d\n", mid + 1);
   else printf("Not found\n");
-   return 0;
 }
