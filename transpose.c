@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-void main() {
+int main() {
     int a[20][20], b[20][20], m, n, i, j;
     printf("enter the rows and columns of matrix\n");
     scanf("%d%d", &m, &n);
@@ -22,4 +22,5 @@ void main() {
     }
     printf("\n");
     }
+    return 0;
     }
