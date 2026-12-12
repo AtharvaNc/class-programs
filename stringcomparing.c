@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main() {
+void main() {
     char str1[100], str2[100];
     int i = 0;
     printf("Enter first string: ");
@@ -15,5 +15,4 @@ int main() {
     else {
         printf("Strings are not equal");
     }
-    return 0;
 }
