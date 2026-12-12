@@ -1,38 +1,30 @@
 
 #include <stdio.h>
-
 struct Student {
     int roll;
     char name[50];
     float marks;
 };
-
 int main() {
     struct Student s[100];
     int choice, count = 0, i, search, found;
-
     do {
         printf("\n===== STUDENT MANAGEMENT SYSTEM =====\n");
         printf("1. Add Student\n");
         printf("2. Display Students\n");
         printf("3. Search Student\n");
         printf("4. Exit\n");
-
         printf("Enter your choice: ");
         scanf("%d", &choice);
-
         switch(choice) {
             case 1:
                 if(count < 100) {
                     printf("Enter Roll Number: ");
                     scanf("%d", &s[count].roll);
-
                     printf("Enter Name: ");
                     scanf(" %49[^\n]", s[count].name);
-
                     printf("Enter Marks: ");
                     scanf("%f", &s[count].marks);
-
                     count++;
                     printf("Student added successfully!\n");
                 }
