@@ -1,7 +1,6 @@
 #include<stdio.h>
 #include<string.h>
-int main()
-{
+int main(){
 char str1[30],str2[30];
 printf("enter string value\n");
 scanf("%29s",str1);
