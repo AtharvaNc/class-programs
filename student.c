@@ -58,7 +58,6 @@ int loadData(struct Student s[]) {
     fclose(f);
     return n;
 }
-
 void addStudent(struct Student s[], int *count) {
     if (*count >= MAX) {
         printf("Student limit reached!\n");
@@ -118,11 +117,9 @@ void deleteStudent(struct Student s[], int *count) {
     saveData(s, *count);
     printf("Student deleted!\n");
 }
-
 int main(void) {
     struct Student s[MAX];
     int count = loadData(s);
-
     while (1) {
         printf("\n===== STUDENT MANAGEMENT SYSTEM =====\n");
         printf("1. Add Student\n");
@@ -131,7 +128,6 @@ int main(void) {
         printf("4. Exit\n");
         printf("5. Update Marks\n");
         printf("6. Delete Student\n");
-
         switch (readInt("Enter your choice: ")) {
             case 1: addStudent(s, &count); break;
             case 2: displayStudents(s, count); break;
