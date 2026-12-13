@@ -1,5 +1,5 @@
 #include <stdio.h>
-int main(void) {
+int main(void){
     int length, width, a, b, rem;
     printf("Enter the length of the floor in cm: ");
     scanf("%d", &length);
