@@ -1,5 +1,4 @@
 #include <stdio.h>
-
 int main(void) {
     char str1[20], str2[20];
     int len1 = 0, len2 = 0, i = 0;
