@@ -2,7 +2,7 @@
 #include <stdio.h>
 #include <string.h>
 
-void main() {
+int main() {
     char s1[50],s2[50];
     int i, j = 0;
 
@@ -18,5 +18,6 @@ void main() {
         printf("%s is a palindrome\n", s1);
     else
         printf("%s is not a palindrome\n", s1);
+    return 0;
 
 }
