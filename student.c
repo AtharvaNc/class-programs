@@ -1,20 +1,16 @@
 #include <stdio.h>
 #include <stdlib.h>
-
 #define MAX 100
 #define FILE_NAME "students.dat"
-
 struct Student {
     int roll;
     char name[50];
     float marks;
 };
-
 void clearLine(void) {
     int c;
     while ((c = getchar()) != '\n' && c != EOF);
 }
-
 int readInt(const char *prompt) {
     int value, r;
     while (1) {
@@ -26,7 +22,6 @@ int readInt(const char *prompt) {
         printf("Invalid input!\n");
     }
 }
-
 float readMarks(const char *prompt) {
     float value;
     int r;
@@ -39,7 +34,6 @@ float readMarks(const char *prompt) {
         printf("Invalid input!\n");
     }
 }
-
 int findStudent(struct Student s[], int count, int roll) {
     for (int i = 0; i < count; i++)
         if (s[i].roll == roll) return i;
@@ -70,25 +64,20 @@ void addStudent(struct Student s[], int *count) {
         printf("Student limit reached!\n");
         return;
     }
-
     struct Student st = {0};
     st.roll = readInt("Enter Roll Number: ");
     if (findStudent(s, *count, st.roll) != -1) {
         printf("Roll number already exists!\n");
         return;
     }
-
     printf("Enter Name: ");
     if (scanf(" %49[^\n]", st.name) != 1) exit(0);
     clearLine();
-
     st.marks = readMarks("Enter Marks: ");
-
     s[(*count)++] = st;
     saveData(s, *count);
     printf("Student added successfully!\n");
 }
-
 void displayStudents(struct Student s[], int count) {
     if (count == 0) {
         printf("No student records found.\n");
@@ -99,7 +88,6 @@ void displayStudents(struct Student s[], int count) {
         printf("\nRoll Number: %d\nName: %s\nMarks: %.2f\n",
                s[i].roll, s[i].name, s[i].marks);
 }
-
 void searchStudent(struct Student s[], int count) {
     int i = findStudent(s, count, readInt("Enter Roll Number to search: "));
     if (i == -1) {
@@ -108,7 +96,6 @@ void searchStudent(struct Student s[], int count) {
     }
     printf("Student Found!\nName: %s\nMarks: %.2f\n", s[i].name, s[i].marks);
 }
-
 void updateMarks(struct Student s[], int count) {
     int i = findStudent(s, count, readInt("Enter Roll Number: "));
     if (i == -1) {
@@ -119,7 +106,6 @@ void updateMarks(struct Student s[], int count) {
     saveData(s, count);
     printf("Marks updated!\n");
 }
-
 void deleteStudent(struct Student s[], int *count) {
     int pos = findStudent(s, *count, readInt("Enter Roll Number: "));
     if (pos == -1) {
