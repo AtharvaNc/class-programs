@@ -1,7 +1,7 @@
 #include <stdio.h>
 #include <math.h>
 #define PI 3.142
-int main(void) {
+int main(void){
 int degree, i;
 float x, num, den, term, sum = 0.0f;
 printf("Enter the value of degrees: ");
