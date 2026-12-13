@@ -9,5 +9,4 @@ total=a+b+c+d+e;
 average=total/5.0;
 percentage=(total/500.0)*100;
 printf("total=%d,average=%0.2f,percentage=%0.2f",total,average,percentage);
-
 }
