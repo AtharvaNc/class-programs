@@ -1,8 +1,7 @@
 #include<stdio.h>
 int largest(int a[20], int n);
-void main()
-{
-    int a[20], n, i, max;
+void main(){
+int a[20], n, i, max;
     printf("Enter the value of n\n");
     scanf("%d", &n);
     printf("Enter %d values\n", n);
