@@ -5,7 +5,7 @@ int n, x;
 printf("Enter the value of n\n");
 scanf("%d", &n);
 x = sum(n);
-printf("Sum of natural numbers=%d\n", x);
+ printf("Sum of natural numbers=%d\n", x);
 }
 int sum(int n)
 {
