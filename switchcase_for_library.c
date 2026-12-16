@@ -2,10 +2,8 @@
 #include <stdio.h>
 #include <string.h>
 #include <stdlib.h>
-
 #define MAX 100
 #define FILE_NAME "library.dat"
-
 struct Book {
     int id;
     char title[100];
@@ -13,11 +11,8 @@ struct Book {
     int quantity;
     int issued;
 };
-
 struct Book books[MAX];
 int count = 0;
-
-// Function declarations
 void loadBooks();
 void saveBooks();
 void addBook();
@@ -26,12 +21,9 @@ void searchBook();
 void issueBook();
 void returnBook();
 void deleteBook();
-
 int main() {
     int choice;
-
     loadBooks();
-
     do {
         printf("\n========== DIGITAL LIBRARY ==========\n");
         printf("1. Add Book\n");
@@ -41,56 +33,42 @@ int main() {
         printf("5. Return Book\n");
         printf("6. Delete Book\n");
         printf("7. Exit\n");
-
         printf("Enter your choice: ");
         if (scanf("%d", &choice) != 1) {
             printf("Invalid input!\n");
             return 1;
         }
-
         switch (choice) {
             case 1:
                 addBook();
                 break;
-
             case 2:
                 displayBooks();
                 break;
-
             case 3:
                 searchBook();
                 break;
-
             case 4:
                 issueBook();
                 break;
-
             case 5:
                 returnBook();
                 break;
-
             case 6:
                 deleteBook();
                 break;
-
             case 7:
                 saveBooks();
                 printf("Library data saved. Goodbye!\n");
                 break;
-
             default:
                 printf("Invalid choice! Try again.\n");
         }
-
     } while (choice != 7);
-
     return 0;
 }
-
-// Load records from file
 void loadBooks() {
     FILE *fp = fopen(FILE_NAME, "rb");
-
     if (fp == NULL) {
         return;
     }
@@ -98,29 +76,22 @@ void loadBooks() {
                   MAX, fp);
     fclose(fp);
 }
-// Save records to file
 void saveBooks() {
     FILE *fp = fopen(FILE_NAME, "wb");
-
     if (fp == NULL) {
         printf("Error saving data!\n");
         return;
     }
-
     fwrite(books, sizeof(struct Book), count, fp);
 
     fclose(fp);
 }
-
-// Add a new book
 void addBook() {
     if (count >= MAX) {
         printf("Library is full!\n");
         return;
     }
-
     int id, i;
-
     printf("Enter Book ID: ");
     scanf("%d", &id);
 
@@ -130,7 +101,6 @@ void addBook() {
             return;
         }
     }
-
     books[count].id = id;
     printf("Enter Book Title: ");
     scanf(" %99[^\n]", books[count].title);
@@ -143,25 +113,17 @@ void addBook() {
         return;
     }
    books[count].issued = 0;
-
     count++;
-
-    saveBooks();
-
+ saveBooks();
     printf("Book added successfully!\n");
 }
-
-// Display all books
 void displayBooks() {
     int i;
-
     if (count == 0) {
         printf("No books available!\n");
         return;
     }
-
     printf("\n========== BOOK RECORDS ==========\n");
-
     for (i = 0; i < count; i++) {
         printf("\nBook ID: %d\n", books[i].id);
         printf("Title: %s\n", books[i].title);
@@ -172,21 +134,16 @@ void displayBooks() {
                books[i].quantity - books[i].issued);
     }
 }
-
-// Search books by ID or title
 void searchBook() {
     int choice, id, i, found = 0;
     char title[100];
-
     printf("1. Search by ID\n");
     printf("2. Search by Title\n");
     printf("Enter choice: ");
     scanf("%d", &choice);
-
     if (choice == 1) {
         printf("Enter Book ID: ");
-        scanf("%d", &id);
-
+        scanf("%d", &id
         for (i = 0; i < count; i++) {
             if (books[i].id == id) {
                 printf("Book Found: %s\n",
@@ -222,7 +179,7 @@ void searchBook() {
     }
 }
 
-// Issue a book
+
 void issueBook() {
     int id, i;
 
@@ -246,7 +203,7 @@ void issueBook() {
     printf("Book not found!\n");
 }
 
-// Return a book
+
 void returnBook() {
     int id, i;
 
@@ -270,7 +227,7 @@ printf("Book returned successfully!\n");
     printf("Book not found!\n");
 }
 
-// Delete a book
+
 void deleteBook() {
     int id, i, j;
     printf("Enter Book ID to delete: ");
