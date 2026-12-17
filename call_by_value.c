@@ -1,6 +1,7 @@
 #include<stdio.h>
 int sum(int n);
-void main(){
+void main()
+{
 int n, x;
 printf("Enter the value of n\n");
 scanf("%d", &n);
