@@ -1,6 +1,5 @@
 #include<stdio.h>
-void main()
-{
+void main(){
   int a[20][20],b[20][20],c[20][20],m,n,i,j;
 printf("enter the number of rows and column");
 scanf("%d%d",&m,&n);
